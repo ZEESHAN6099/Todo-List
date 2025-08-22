@@ -1,4 +1,4 @@
-# ✅ Angular To-Do List Component
+# ✅ Angular To-Do List
 
 A lightweight **To-Do List application** built with **Angular**, demonstrating basic state management, two-way data binding, and event handling.  
 This project allows users to **add and remove tasks** with a clean and minimal interface.
