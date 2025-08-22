@@ -1,0 +1,112 @@
+.todo-card {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+.todo-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+}
+
+.todo-card div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.todo-card input {
+  flex: 1;
+  max-width: 320px;
+  padding: 12px 16px;
+  border: 1px solid #dcdcdc;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.todo-card input:focus {
+  border: 1px solid #47b85a;
+  box-shadow: 0 0 6px rgba(79, 172, 254, 0.4);
+}
+
+.todo-card button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #00f2fe,#55e073 );
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.todo-card button:hover {
+  background: linear-gradient(135deg, #00f2fe, #4facfe);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.todo-card button:active {
+  transform: scale(0.96);
+}
+
+.todo-card p {
+  text-align: center;
+  font-size: 14px;
+  color: #999;
+  font-style: italic;
+}
+
+.todo-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-card ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.todo-card ul li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.todo-card ul li button {
+  background: #ff4d4f;
+  border: none;
+  color: white;
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.todo-card ul li button:hover {
+  background: #e04344;
+  transform: scale(1.05);
+}
+
+.todo-card ul li button:active {
+  transform: scale(0.95);
+}
